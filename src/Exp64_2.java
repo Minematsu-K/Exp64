@@ -1,0 +1,9 @@
+class Exp64_2 {
+	public static void main(String[] args) {
+		String word = new String("apple"); 
+		String empty = new String("");
+
+		System.out.println(word.isEmpty());
+		System.out.println(empty.isEmpty());
+	}
+}
